@@ -1,0 +1,36 @@
+columnSuffix: null
+handle: buttonFile
+instructions: null
+name: 'Sidebar Downloads - Sidebar Download - FIle to Download'
+searchable: true
+settings:
+  allowSelfRelations: false
+  allowSubfolders: false
+  allowUploads: true
+  allowedKinds: null
+  branchLimit: null
+  defaultPlacement: end
+  defaultUploadLocationSource: 'volume:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  defaultUploadLocationSubpath: null
+  maintainHierarchy: false
+  maxRelations: 1
+  minRelations: null
+  previewMode: full
+  restrictFiles: false
+  restrictLocation: false
+  restrictedDefaultUploadSubpath: null
+  restrictedLocationSource: 'volume:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  restrictedLocationSubpath: null
+  selectionLabel: 'Add a file'
+  showSearchInput: true
+  showSiteMenu: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: true
+  sources:
+    - 'volume:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: list
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Assets

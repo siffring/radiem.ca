@@ -1,0 +1,14 @@
+contentColumnType: text
+handle: mailChimpForm
+instructions: 'Paste in the MailChimp embed code.'
+name: 'Mail Chimp Form'
+searchable: true
+settings:
+  charLimit: ''
+  columnType: text
+  initialRows: '8'
+  multiline: '1'
+  placeholder: ''
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\PlainText

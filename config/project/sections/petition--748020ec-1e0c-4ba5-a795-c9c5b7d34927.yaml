@@ -1,0 +1,24 @@
+enableVersioning: true
+entryTypes:
+  -
+    uid: c9fb321e-ea54-4eaa-a329-3de3ba8e3504 # Petition
+handle: petition
+maxAuthors: 1
+name: Petition
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  4bf5dd17-9248-425e-ae19-78131372a730: # Radiem (en-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: petition
+    uriFormat: petition
+  61bc2efb-a874-4531-80d2-64ce6794ada4: # Radiem (fr-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: petition
+    uriFormat: la-lettre-dappui
+type: single

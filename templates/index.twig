@@ -1,0 +1,12 @@
+{% extends "_layout" %}
+
+{% block content %}
+  <h1>{{ entry.title }}</h1>
+
+  {% for block in entry.contentBuilder.all() %}
+    {% set class = block.featured ? 'featured' : '' %}
+    <div class="{{ class }}">
+      {{ block.text }}
+    </div>
+  {% endfor %}
+{% endblock %}

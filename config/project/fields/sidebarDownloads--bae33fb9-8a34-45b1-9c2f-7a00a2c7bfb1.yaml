@@ -1,0 +1,16 @@
+contentColumnType: string
+handle: sidebarDownloads
+instructions: ''
+name: 'Sidebar Downloads'
+searchable: true
+settings:
+  entryTypes:
+    -
+      uid: 27a56a22-855c-4721-b1ca-df05face37c3
+  maxEntries: '2'
+  minEntries: null
+  propagationMethod: all
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Matrix

@@ -1,0 +1,23 @@
+fieldLayouts:
+  126cb7bd-032e-4733-8bba-79df42d0c48c:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: Question
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 35bd1376-1f8b-4b9f-986e-a54e60006b9c
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: cf440b5f-b11a-4928-8563-f97c761082f9
+        name: Content
+        sortOrder: 1
+        uid: 7a4f6316-9b3e-4203-83e1-496b3a7cab63
+handle: faqList_faq
+hasTitleField: true
+name: FAQ
+sortOrder: 0
+titleFormat: null

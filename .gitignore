@@ -1,5 +1,28 @@
-# Craft 2 Storage (https://craftcms.com/support/craft-storage-gitignore)
-# not necessary for Craft 3 (https://github.com/craftcms/craft/issues/26)
-/craft/storage/*
-!/craft/storage/rebrand
-/public/uploads/*
+# Composer
+/vendor/
+
+# Environment
+/.env
+/.env.backup
+
+# Craft 5 storage (https://github.com/craftcms/craft/blob/main/.gitignore)
+/storage/*
+!/storage/.gitkeep
+
+# Compiled CP resources
+/web/cpresources/
+
+# Uploaded assets (manage out-of-band; comment out if you want them tracked)
+/web/uploads/*
+!/web/uploads/.gitkeep
+
+# Local migration scratch + DB dumps
+/.migration-work/
+/.legacy/
+/db/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

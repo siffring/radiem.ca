@@ -1,0 +1,24 @@
+enableVersioning: true
+entryTypes:
+  -
+    uid: b3bb2287-5ba8-43d6-9469-0ba0ff7d688e # Contact
+handle: contact
+maxAuthors: 1
+name: Contact
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  4bf5dd17-9248-425e-ae19-78131372a730: # Radiem (en-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: contact
+    uriFormat: contact
+  61bc2efb-a874-4531-80d2-64ce6794ada4: # Radiem (fr-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: contact
+    uriFormat: contact
+type: single

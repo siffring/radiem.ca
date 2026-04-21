@@ -1,0 +1,28 @@
+fieldLayouts:
+  b250d8a7-38aa-4495-979b-cb2d1edd686d:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: Title
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: c2df9c5a-ddb7-4918-9c61-c61d05a87bb6
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: true
+            type: craft\fieldlayoutelements\CustomField
+            uid: a6fb0455-b6ff-4975-91a2-a128226ad691
+          -
+            fieldUid: 0bc3a69e-3fcc-4277-82b4-b35ebb739e59 # Tags
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: e2223955-d4b5-49ce-b56f-76409cdc620b
+        name: Content
+        sortOrder: 1
+        uid: ae429314-a3e4-4dea-bd4a-fdc88144c2fc
+handle: news
+hasTitleField: true
+name: News
+sortOrder: 0
+titleFormat: null

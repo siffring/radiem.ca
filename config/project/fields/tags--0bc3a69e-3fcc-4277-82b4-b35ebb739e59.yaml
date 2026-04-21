@@ -1,0 +1,11 @@
+contentColumnType: string
+handle: tags
+instructions: null
+name: Tags
+searchable: true
+settings:
+  localizeRelations: false
+  source: 'taggroup:5fe3ba1d-3314-4fcd-9c89-a1353e904e94' # Default
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Tags

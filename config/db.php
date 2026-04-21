@@ -1,0 +1,18 @@
+<?php
+/**
+ * Database configuration. All values come from the environment.
+ * @see https://craftcms.com/docs/5.x/reference/config/db.html
+ */
+
+use craft\helpers\App;
+
+return [
+    'driver' => App::env('CRAFT_DB_DRIVER') ?: 'mysql',
+    'server' => App::env('CRAFT_DB_SERVER') ?: 'localhost',
+    'port' => App::env('CRAFT_DB_PORT') ?: 3306,
+    'database' => App::env('CRAFT_DB_DATABASE') ?: '',
+    'user' => App::env('CRAFT_DB_USER') ?: 'root',
+    'password' => App::env('CRAFT_DB_PASSWORD') ?: '',
+    'schema' => App::env('CRAFT_DB_SCHEMA') ?: 'public',
+    'tablePrefix' => App::env('CRAFT_DB_TABLE_PREFIX') ?: 'craft',
+];

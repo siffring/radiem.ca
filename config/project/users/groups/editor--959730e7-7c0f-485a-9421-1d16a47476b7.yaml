@@ -1,0 +1,86 @@
+handle: editor
+name: Editor
+permissions:
+  - accesssitewhensystemisoff
+  - accesscp
+  - 'editsite:61bc2efb-a874-4531-80d2-64ce6794ada4' # Radiem (fr-CA)
+  - 'editsite:4bf5dd17-9248-425e-ae19-78131372a730' # Radiem (en-CA)
+  - 'deletepeerentrydrafts:d7f2b410-eac9-4f08-ac47-cfcef4cbd1f3' # À Propos
+  - 'deletepeerentrydrafts:f2b9242a-6b2a-4f8f-97ad-6463177fc408' # Acceuil
+  - 'deletepeerentrydrafts:c313b976-a8ee-42b9-b432-9d132f9cf2e6' # Contact
+  - 'deletepeerentrydrafts:8de442a4-e990-49fa-bb1b-3392715edefc' # FAQ
+  - 'createentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'deleteentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'deletepeerentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'deletepeerentrydrafts:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'createentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'deleteentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'deletepeerentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'deletepeerentrydrafts:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'deletepeerentrydrafts:93615496-e5c1-4286-a682-d7cc7d61436d' # Appuyez la cause
+  - 'deletepeerentrydrafts:238c6941-ccf1-4ae9-996e-d085bf327548' # Become a Member
+  - 'deletepeerentrydrafts:748020ec-1e0c-4ba5-a795-c9c5b7d34927' # Petition
+  - 'viewassets:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'saveassets:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'deleteassets:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'replacefiles:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'editimages:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'viewpeerassets:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'savepeerassets:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'replacepeerfiles:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'deletepeerassets:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'editpeerimages:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'createfolders:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  - 'viewassets:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'saveassets:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'deleteassets:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'replacefiles:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'editimages:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'viewpeerassets:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'savepeerassets:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'replacepeerfiles:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'deletepeerassets:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'editpeerimages:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'createfolders:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  - 'viewentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'saveentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'viewpeerentrydrafts:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'savepeerentrydrafts:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'viewpeerentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'savepeerentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News
+  - 'viewentries:8de442a4-e990-49fa-bb1b-3392715edefc' # FAQ
+  - 'saveentries:8de442a4-e990-49fa-bb1b-3392715edefc' # FAQ
+  - 'viewpeerentrydrafts:8de442a4-e990-49fa-bb1b-3392715edefc' # FAQ
+  - 'savepeerentrydrafts:8de442a4-e990-49fa-bb1b-3392715edefc' # FAQ
+  - 'viewentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'saveentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'viewpeerentrydrafts:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'savepeerentrydrafts:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'viewpeerentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'savepeerentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'viewentries:238c6941-ccf1-4ae9-996e-d085bf327548' # Become a Member
+  - 'saveentries:238c6941-ccf1-4ae9-996e-d085bf327548' # Become a Member
+  - 'viewpeerentrydrafts:238c6941-ccf1-4ae9-996e-d085bf327548' # Become a Member
+  - 'savepeerentrydrafts:238c6941-ccf1-4ae9-996e-d085bf327548' # Become a Member
+  - 'viewentries:748020ec-1e0c-4ba5-a795-c9c5b7d34927' # Petition
+  - 'saveentries:748020ec-1e0c-4ba5-a795-c9c5b7d34927' # Petition
+  - 'viewpeerentrydrafts:748020ec-1e0c-4ba5-a795-c9c5b7d34927' # Petition
+  - 'savepeerentrydrafts:748020ec-1e0c-4ba5-a795-c9c5b7d34927' # Petition
+  - 'viewentries:93615496-e5c1-4286-a682-d7cc7d61436d' # Appuyez la cause
+  - 'saveentries:93615496-e5c1-4286-a682-d7cc7d61436d' # Appuyez la cause
+  - 'viewpeerentrydrafts:93615496-e5c1-4286-a682-d7cc7d61436d' # Appuyez la cause
+  - 'savepeerentrydrafts:93615496-e5c1-4286-a682-d7cc7d61436d' # Appuyez la cause
+  - 'viewentries:c313b976-a8ee-42b9-b432-9d132f9cf2e6' # Contact
+  - 'saveentries:c313b976-a8ee-42b9-b432-9d132f9cf2e6' # Contact
+  - 'viewpeerentrydrafts:c313b976-a8ee-42b9-b432-9d132f9cf2e6' # Contact
+  - 'savepeerentrydrafts:c313b976-a8ee-42b9-b432-9d132f9cf2e6' # Contact
+  - 'viewentries:d7f2b410-eac9-4f08-ac47-cfcef4cbd1f3' # À Propos
+  - 'saveentries:d7f2b410-eac9-4f08-ac47-cfcef4cbd1f3' # À Propos
+  - 'viewpeerentrydrafts:d7f2b410-eac9-4f08-ac47-cfcef4cbd1f3' # À Propos
+  - 'savepeerentrydrafts:d7f2b410-eac9-4f08-ac47-cfcef4cbd1f3' # À Propos
+  - 'viewentries:f2b9242a-6b2a-4f8f-97ad-6463177fc408' # Acceuil
+  - 'saveentries:f2b9242a-6b2a-4f8f-97ad-6463177fc408' # Acceuil
+  - 'viewpeerentrydrafts:f2b9242a-6b2a-4f8f-97ad-6463177fc408' # Acceuil
+  - 'savepeerentrydrafts:f2b9242a-6b2a-4f8f-97ad-6463177fc408' # Acceuil
+  - 'changeauthorforpeerentries:49f0af2d-718a-49a8-a5a4-3e265f4c2933' # FAQ List
+  - 'changeauthorforpeerentries:4ad16483-d0b9-4a07-81bb-fdb011d222df' # News

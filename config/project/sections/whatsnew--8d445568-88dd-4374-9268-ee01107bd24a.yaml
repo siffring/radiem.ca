@@ -1,0 +1,24 @@
+enableVersioning: true
+entryTypes:
+  -
+    uid: f556fedb-a3c3-417a-bd66-ce2f13ae1957 # What's New
+handle: whatsnew
+maxAuthors: 1
+name: "What's New"
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  4bf5dd17-9248-425e-ae19-78131372a730: # Radiem (en-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: whats-new
+    uriFormat: whats-new
+  61bc2efb-a874-4531-80d2-64ce6794ada4: # Radiem (fr-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: whats-new
+    uriFormat: quoi-de-neuf
+type: single

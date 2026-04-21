@@ -1,4 +1,0 @@
-{
-	"buttons": ["source","style","format","bold","italic","lists","link","image","video"],"plugins":["fullscreen","source","video","inlinestyle"],
-	"toolbarFixed": true
-}

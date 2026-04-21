@@ -1,0 +1,23 @@
+fieldLayouts:
+  9239c20e-9020-49c5-86b5-655f8d6623c0:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: ''
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 8734e791-15c2-4735-a64b-337ccbc4237a
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8707be8b-19c2-4c0a-b8d3-c3e7f6b6e790
+        name: Content
+        sortOrder: 1
+        uid: c6b683dc-8bbc-4597-9614-e3a42613b2ea
+handle: donate
+hasTitleField: true
+name: 'Appuyez la cause'
+sortOrder: 0
+titleFormat: null

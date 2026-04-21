@@ -1,0 +1,16 @@
+contentColumnType: string
+handle: sidebarButtons
+instructions: ''
+name: 'Sidebar Buttons'
+searchable: true
+settings:
+  entryTypes:
+    -
+      uid: 339c5beb-ad34-4e44-8585-86907afe4ede
+  maxEntries: null
+  minEntries: null
+  propagationMethod: all
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Matrix

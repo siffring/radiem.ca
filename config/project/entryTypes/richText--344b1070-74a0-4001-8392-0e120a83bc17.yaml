@@ -1,0 +1,61 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  4e06f87e-57e8-4fde-ad5c-9a4afb0f9887:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:71173c51-bd24-4aa7-98be-2e8c0f727ea3'
+      - 'layoutElement:72779c4b-9f29-460a-8826-a4b3a4445e28'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 5a14b498-f376-4995-a680-07ef29881f4e
+            handle: null
+            instructions: null
+            label: Text
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 71173c51-bd24-4aa7-98be-2e8c0f727ea3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: ffb8ba3f-0728-4194-ad83-25aaa3d34bd2
+            handle: null
+            instructions: null
+            label: Featured
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 72779c4b-9f29-460a-8826-a4b3a4445e28
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 559947a3-37f4-4fba-aca1-0df514d321fd
+        userCondition: null
+    thumbFieldKey: null
+handle: richText
+hasTitleField: false
+icon: null
+name: 'Rich Text'
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

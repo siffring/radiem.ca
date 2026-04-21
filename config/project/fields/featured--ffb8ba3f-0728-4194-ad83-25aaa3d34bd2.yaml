@@ -1,0 +1,13 @@
+columnSuffix: null
+handle: featured
+instructions: 'Featured text blocks will have a background colour applied.'
+name: 'Content Builder - Rich Text - Featured'
+searchable: true
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch

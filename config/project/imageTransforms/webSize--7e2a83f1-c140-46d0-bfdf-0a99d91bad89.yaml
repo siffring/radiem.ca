@@ -1,0 +1,10 @@
+format: null
+handle: webSize
+height: null
+interlace: none
+mode: crop
+name: 'Web Size'
+position: center-center
+quality: null
+upscale: true
+width: 1000

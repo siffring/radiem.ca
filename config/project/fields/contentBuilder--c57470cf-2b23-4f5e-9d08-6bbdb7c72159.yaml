@@ -1,0 +1,16 @@
+contentColumnType: string
+handle: contentBuilder
+instructions: ''
+name: 'Content Builder'
+searchable: true
+settings:
+  entryTypes:
+    -
+      uid: 344b1070-74a0-4001-8392-0e120a83bc17
+  maxEntries: null
+  minEntries: null
+  propagationMethod: all
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Matrix

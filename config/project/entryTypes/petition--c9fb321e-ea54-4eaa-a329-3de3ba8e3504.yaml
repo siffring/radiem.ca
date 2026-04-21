@@ -1,0 +1,28 @@
+fieldLayouts:
+  9d039d13-4733-46b1-9dc5-5b4179c7eccc:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: ''
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 97213d5e-89a2-4882-9741-35ea4fe70d8b
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5b5d5644-d297-4ef7-9c07-a69468250d3d
+          -
+            fieldUid: b4516b06-5275-455d-8228-31e574bfdbf5 # Petition Forms
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: dec957ae-4112-48cd-b083-b70b349eac54
+        name: Content
+        sortOrder: 1
+        uid: 5949f96e-9223-40c7-a904-de98ffe7d9ff
+handle: petition
+hasTitleField: true
+name: Petition
+sortOrder: 0
+titleFormat: null

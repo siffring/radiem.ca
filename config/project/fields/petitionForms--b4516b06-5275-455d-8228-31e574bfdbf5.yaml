@@ -1,0 +1,23 @@
+contentColumnType: string
+handle: petitionForms
+instructions: ''
+name: 'Petition Forms'
+searchable: true
+settings:
+  allowedKinds:
+    - pdf
+  defaultUploadLocationSource: 'volume:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  defaultUploadLocationSubpath: ''
+  limit: '3'
+  localizeRelations: false
+  restrictFiles: '1'
+  selectionLabel: 'Add a file'
+  singleUploadLocationSource: 'volume:1b740af6-1ac0-4246-9add-9543d4cd228f' # Images
+  singleUploadLocationSubpath: ''
+  sources:
+    - 'volume:02ef134f-a600-4476-818e-448180f6efe5' # Documents
+  useSingleFolder: ''
+  viewMode: list
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Assets

@@ -1,0 +1,8 @@
+baseUrl: $SITE_URL_FR
+handle: fr_ca
+hasUrls: true
+language: fr-CA
+name: 'Radiem (fr-CA)'
+primary: true
+siteGroup: b20914f1-d1a1-4fcf-8863-6a674c7a3554 # Radiem (fr-CA)
+sortOrder: 1

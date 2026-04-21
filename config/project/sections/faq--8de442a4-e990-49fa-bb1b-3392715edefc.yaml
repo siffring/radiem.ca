@@ -1,0 +1,24 @@
+enableVersioning: true
+entryTypes:
+  -
+    uid: 2c922ddc-3eb7-4967-be99-9612ea318633 # FAQ Page
+handle: faq
+maxAuthors: 1
+name: FAQ
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  4bf5dd17-9248-425e-ae19-78131372a730: # Radiem (en-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: faq
+    uriFormat: faq
+  61bc2efb-a874-4531-80d2-64ce6794ada4: # Radiem (fr-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: faq
+    uriFormat: faq
+type: single

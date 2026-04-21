@@ -1,0 +1,18 @@
+{% extends "_layout" %}
+
+{% block content %}
+  <h1>{{ entry.title }}</h1>
+
+  {{ entry.body }}
+
+  {% for set in entry.whatsnewset.all() %}
+    {{ set.news }}
+
+    <div class="petitionFormLinks">
+      {% for doc in set.files.all() %}
+        <a href="{{ doc.url }}" style="margin-bottom: 5px;"><img src="/assets/static/img/download.png" alt="" />{{ doc.title }}</a>
+      {% endfor %}
+    </div>
+    <br /><br />
+  {% endfor %}
+{% endblock %}

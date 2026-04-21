@@ -1,0 +1,33 @@
+# Apache config for Craft 5
+# - Send all requests through index.php for clean URLs
+# - 301 legacy URLs (French at root, English already at /en/) to the new
+#   /fr/ and /en/ prefixes that Craft 5 uses for the two sites.
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 1) If the request is for an actual file or directory, serve it as-is.
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # 2) Legacy URL redirects.
+    #    Pre-Craft-5, French lived at "/" and English at "/en/". After upgrade,
+    #    French lives at "/fr/" and English stays at "/en/". Anything that does
+    #    not already begin with /fr/, /en/, /cpresources/, /uploads/, /assets/,
+    #    /index.php, or /admin gets rewritten to /fr/<same path>.
+    RewriteCond %{REQUEST_URI} !^/(fr|en|admin|cpresources|uploads|assets|index\.php|favicon\.ico|robots\.txt)(/|$) [NC]
+    RewriteRule ^$ /fr/ [R=301,L]
+
+    RewriteCond %{REQUEST_URI} !^/(fr|en|admin|cpresources|uploads|assets|index\.php|favicon\.ico|robots\.txt)(/|$) [NC]
+    RewriteRule ^(.+)$ /fr/$1 [R=301,L]
+
+    # 3) Craft front controller: send all remaining requests through index.php.
+    RewriteRule ^(.+)$ index.php [QSA,L]
+</IfModule>
+
+# Disable directory listing.
+Options -Indexes
+
+# Set the default character set so HTML pages do not need a meta tag.
+AddDefaultCharset utf-8

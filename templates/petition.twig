@@ -1,0 +1,19 @@
+{% extends "_layout" %}
+
+{% block content %}
+  <h1>{{ entry.title }}</h1>
+
+  {{ entry.body }}
+
+  <div class="petitionFormLinks">
+    {% if currentSite.handle == 'fr_ca' %}
+      {% for doc in entry.petitionForms.all() %}
+        <a href="{{ doc.url }}"><img src="/assets/static/img/download.png" alt="" />{{ doc.title }}</a>
+      {% endfor %}
+    {% else %}
+      {% for doc in entry.petitionForms.orderBy('dateCreated desc').all() %}
+        <a href="{{ doc.url }}"><img src="/assets/static/img/download.png" alt="" />{{ doc.title }}</a>
+      {% endfor %}
+    {% endif %}
+  </div>
+{% endblock %}

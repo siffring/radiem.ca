@@ -1,0 +1,19 @@
+enableVersioning: true
+entryTypes:
+  -
+    uid: 1ddd1d4a-1e76-4634-bbc8-1c403f73f247 # News
+handle: news
+maxAuthors: 1
+name: News
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  4bf5dd17-9248-425e-ae19-78131372a730: # Radiem (en-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: news/_entry
+    uriFormat: 'news/{postDate.year}/{slug}'
+type: channel

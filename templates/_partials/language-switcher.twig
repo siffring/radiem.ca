@@ -1,0 +1,19 @@
+{# Language switcher: link to the current entry (or the same path) on the other site. #}
+{% set otherSites = craft.app.sites.allSites|filter(s => s.id != currentSite.id) %}
+
+{% for site in otherSites %}
+  {% set otherLabel = site.handle == 'fr_ca' ? 'Français' : 'English' %}
+
+  {% if entry is defined and entry %}
+    {% set localised = craft.entries().id(entry.id).siteId(site.id).status(null).one() %}
+    {% if localised %}
+      <li>
+        <a href="{{ localised.url }}">{{ otherLabel }}</a>
+      </li>
+    {% endif %}
+  {% else %}
+    <li>
+      <a href="{{ site.baseUrl ~ craft.app.request.pathInfo }}">{{ otherLabel }}</a>
+    </li>
+  {% endif %}
+{% endfor %}

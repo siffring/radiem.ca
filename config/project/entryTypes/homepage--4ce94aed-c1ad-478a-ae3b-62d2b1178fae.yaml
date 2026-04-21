@@ -1,0 +1,33 @@
+fieldLayouts:
+  377bea20-e52e-401d-ad4c-558509315181:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: Title
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 252df1e9-f69c-454c-81b1-1cf220767706
+          -
+            fieldUid: c57470cf-2b23-4f5e-9d08-6bbdb7c72159 # Content Builder
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2502681a-f56b-4b29-b1a3-6b5691454b13
+          -
+            fieldUid: d7c0ba09-169b-4c56-b880-dbedf3e48451 # Sidebar Buttons
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: fec6bd08-77b8-4fe5-b064-2f9e0f3b89fb
+          -
+            fieldUid: bae33fb9-8a34-45b1-9c2f-7a00a2c7bfb1 # Sidebar Downloads
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: 92644589-244f-400e-8e44-25dd62a332dd
+        name: Content
+        sortOrder: 1
+        uid: 97a3f106-2e85-4718-9ca7-a9062c857ec6
+handle: homepage
+hasTitleField: true
+name: Homepage
+sortOrder: 0
+titleFormat: null

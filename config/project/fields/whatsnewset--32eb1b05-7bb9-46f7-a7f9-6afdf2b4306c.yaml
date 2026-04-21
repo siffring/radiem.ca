@@ -1,0 +1,16 @@
+contentColumnType: string
+handle: whatsnewset
+instructions: ''
+name: whatsNewSet
+searchable: true
+settings:
+  entryTypes:
+    -
+      uid: b2b84442-8d48-43bb-afdf-201b74f47364
+  maxEntries: null
+  minEntries: null
+  propagationMethod: none
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Matrix

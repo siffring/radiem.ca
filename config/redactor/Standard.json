@@ -1,0 +1,5 @@
+{
+    "buttons": ["format", "bold", "italic", "lists", "link", "image", "video"],
+    "plugins": ["fullscreen", "video", "inlinestyle"],
+    "toolbarFixed": true
+}

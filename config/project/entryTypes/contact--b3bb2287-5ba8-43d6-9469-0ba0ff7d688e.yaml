@@ -1,0 +1,23 @@
+fieldLayouts:
+  6d351b5d-7e7f-4fd7-ba4d-c89218b0aed0:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: ''
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 6f46ad38-a53e-499b-94a3-68213dad3ace
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: 07c54a3d-1b34-4b30-ba27-1eed6cc71e69
+        name: Content
+        sortOrder: 1
+        uid: ce92ade0-58bb-41d6-8121-9ef36e36053b
+handle: contact
+hasTitleField: true
+name: Contact
+sortOrder: 0
+titleFormat: null

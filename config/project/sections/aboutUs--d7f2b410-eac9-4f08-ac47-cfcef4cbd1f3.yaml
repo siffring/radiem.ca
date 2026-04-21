@@ -1,0 +1,24 @@
+enableVersioning: true
+entryTypes:
+  -
+    uid: f7d871c5-745d-41ec-9776-4a1806165900 # À Propos
+handle: aboutUs
+maxAuthors: 1
+name: 'À Propos'
+previewTargets:
+  -
+    label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  4bf5dd17-9248-425e-ae19-78131372a730: # Radiem (en-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: about
+    uriFormat: about-us
+  61bc2efb-a874-4531-80d2-64ce6794ada4: # Radiem (fr-CA)
+    enabledByDefault: true
+    hasUrls: true
+    template: about
+    uriFormat: a-propos
+type: single

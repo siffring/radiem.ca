@@ -1,0 +1,28 @@
+fieldLayouts:
+  74e21a44-3f55-4980-a427-e0fbf7d9b19a:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: Title
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: aeabdb72-85fc-4ccb-b681-d67fbc6e8d83
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: f10e3bc2-ee69-4c63-967b-757003c0799e
+          -
+            fieldUid: 08d01b06-5cac-4a24-89f7-79830ded0a1a # Mail Chimp Form
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: a896942e-15fb-4cdd-adef-307d023489ce
+        name: Content
+        sortOrder: 1
+        uid: d89c8478-d6e3-4369-83b1-4aaea3ca2568
+handle: becomeAMember
+hasTitleField: true
+name: 'Become a Member'
+sortOrder: 0
+titleFormat: null

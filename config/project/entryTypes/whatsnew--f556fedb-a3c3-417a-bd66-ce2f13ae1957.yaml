@@ -1,0 +1,28 @@
+fieldLayouts:
+  55cb7566-613a-4a04-b7cb-a2edeafecd17:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: ''
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 0efd4cb6-70dc-44b5-9efe-b691090ab81c
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8f19022e-4ee7-44fc-8841-7621257b1982
+          -
+            fieldUid: 32eb1b05-7bb9-46f7-a7f9-6afdf2b4306c # whatsNewSet
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0eece924-210f-43cb-908c-9312477242ec
+        name: 'Tab 1'
+        sortOrder: 1
+        uid: d15f6c99-cebf-4518-9552-2c3696e6251d
+handle: whatsnew
+hasTitleField: true
+name: "What's New"
+sortOrder: 1
+titleFormat: null

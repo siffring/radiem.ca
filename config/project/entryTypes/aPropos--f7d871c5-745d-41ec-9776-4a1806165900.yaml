@@ -1,0 +1,23 @@
+fieldLayouts:
+  ad13cd67-3581-416f-9d64-dc32f6704def:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: ''
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 279b08a7-a00c-47ba-b2f5-a631126ae02d
+          -
+            fieldUid: c57470cf-2b23-4f5e-9d08-6bbdb7c72159 # Content Builder
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: aab88828-ab87-4a32-9417-8a0d3c10e33b
+        name: Content
+        sortOrder: 1
+        uid: 23d53033-c17a-4a9d-a693-a9e4108e4602
+handle: aPropos
+hasTitleField: true
+name: 'À Propos'
+sortOrder: 0
+titleFormat: null

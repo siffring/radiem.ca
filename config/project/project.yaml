@@ -1,0 +1,90 @@
+dateModified: 1776814100
+email:
+  fromEmail: brent@sitewell.com
+  fromName: Radiem
+  template: null
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  documents:
+    hasUrls: true
+    name: Documents
+    settings:
+      path: uploads/documents/
+      url: /uploads/documents/
+    type: craft\fs\Local
+    url: null
+  images:
+    hasUrls: true
+    name: Images
+    settings:
+      path: uploads/images/
+      url: /uploads/images/
+    type: craft\fs\Local
+    url: null
+  userPhotos:
+    hasUrls: false
+    name: 'User Photos'
+    settings:
+      path: '@storage/userphotos'
+    type: craft\fs\Local
+    url: null
+graphql:
+  publicToken:
+    enabled: false
+    expiryDate: null
+meta:
+  __names__:
+    0bc3a69e-3fcc-4277-82b4-b35ebb739e59: Tags # Tags
+    0dc2c4a7-ff40-4c44-9231-7fc3057e28b5: 'User Photos' # User Photos
+    1b740af6-1ac0-4246-9add-9543d4cd228f: Images # Images
+    1ddd1d4a-1e76-4634-bbc8-1c403f73f247: News # News
+    2c922ddc-3eb7-4967-be99-9612ea318633: 'FAQ Page' # FAQ Page
+    02ef134f-a600-4476-818e-448180f6efe5: Documents # Documents
+    4ad16483-d0b9-4a07-81bb-fdb011d222df: News # News
+    4bf5dd17-9248-425e-ae19-78131372a730: 'Radiem (en-CA)' # Radiem (en-CA)
+    4ce94aed-c1ad-478a-ae3b-62d2b1178fae: Homepage # Homepage
+    5fe3ba1d-3314-4fcd-9c89-a1353e904e94: Default # Default
+    7e2a83f1-c140-46d0-bfdf-0a99d91bad89: 'Web Size' # Web Size
+    08d01b06-5cac-4a24-89f7-79830ded0a1a: 'Mail Chimp Form' # Mail Chimp Form
+    8d445568-88dd-4374-9268-ee01107bd24a: "What's New" # What's New
+    8de442a4-e990-49fa-bb1b-3392715edefc: FAQ # FAQ
+    9d92edf1-593e-41b4-b79e-f8c9cac75a34: FAQ # FAQ
+    32eb1b05-7bb9-46f7-a7f9-6afdf2b4306c: whatsNewSet # whatsNewSet
+    49f0af2d-718a-49a8-a5a4-3e265f4c2933: 'FAQ List' # FAQ List
+    61bc2efb-a874-4531-80d2-64ce6794ada4: 'Radiem (fr-CA)' # Radiem (fr-CA)
+    78fa971e-b30d-460a-b8f2-ad717ea6b024: 'Appuyez la cause' # Appuyez la cause
+    97a4072e-cc95-4ecc-9c40-ab0076d35d45: Body # Body
+    238c6941-ccf1-4ae9-996e-d085bf327548: 'Become a Member' # Become a Member
+    22668dbf-ab43-4a57-abd9-4bf57cd6d026: 'Become a Member' # Become a Member
+    748020ec-1e0c-4ba5-a795-c9c5b7d34927: Petition # Petition
+    959730e7-7c0f-485a-9421-1d16a47476b7: Editor # Editor
+    93615496-e5c1-4286-a682-d7cc7d61436d: 'Appuyez la cause' # Appuyez la cause
+    abc21c3f-bfa0-4092-91b0-4ca26137747f: whatsNewDocs # whatsNewDocs
+    b3bb2287-5ba8-43d6-9469-0ba0ff7d688e: Contact # Contact
+    b4516b06-5275-455d-8228-31e574bfdbf5: 'Petition Forms' # Petition Forms
+    b20914f1-d1a1-4fcf-8863-6a674c7a3554: 'Radiem (fr-CA)' # Radiem (fr-CA)
+    bae33fb9-8a34-45b1-9c2f-7a00a2c7bfb1: 'Sidebar Downloads' # Sidebar Downloads
+    c9fb321e-ea54-4eaa-a329-3de3ba8e3504: Petition # Petition
+    c313b976-a8ee-42b9-b432-9d132f9cf2e6: Contact # Contact
+    c57470cf-2b23-4f5e-9d08-6bbdb7c72159: 'Content Builder' # Content Builder
+    d7c0ba09-169b-4c56-b880-dbedf3e48451: 'Sidebar Buttons' # Sidebar Buttons
+    d7f2b410-eac9-4f08-ac47-cfcef4cbd1f3: 'À Propos' # À Propos
+    f2b9242a-6b2a-4f8f-97ad-6463177fc408: Acceuil # Acceuil
+    f7d871c5-745d-41ec-9776-4a1806165900: 'À Propos' # À Propos
+    f556fedb-a3c3-417a-bd66-ce2f13ae1957: "What's New" # What's New
+plugins:
+  redactor:
+    edition: standard
+    enabled: true
+    schemaVersion: 2.3.0
+  translate:
+    enabled: '1'
+    licenseKey: null
+    schemaVersion: 1.0.0
+    settings: null
+system:
+  edition: pro
+  live: true
+  name: Radiem
+  schemaVersion: 5.9.0.8
+  timeZone: America/Toronto

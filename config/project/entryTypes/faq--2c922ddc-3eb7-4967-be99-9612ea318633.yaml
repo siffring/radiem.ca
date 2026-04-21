@@ -1,0 +1,23 @@
+fieldLayouts:
+  5f8c7762-0ed3-4c9d-afaa-eb82834a9612:
+    tabs:
+      -
+        elements:
+          -
+            instructions: null
+            label: ''
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 723649da-5d78-448f-8352-ca060b51faec
+          -
+            fieldUid: 97a4072e-cc95-4ecc-9c40-ab0076d35d45 # Body
+            required: false
+            type: craft\fieldlayoutelements\CustomField
+            uid: abdf42a0-fa5e-44d0-b441-c2e2b31177ab
+        name: Content
+        sortOrder: 1
+        uid: 525805c6-b257-44f1-80ba-7440aea1bdeb
+handle: faq
+hasTitleField: true
+name: 'FAQ Page'
+sortOrder: 0
+titleFormat: null

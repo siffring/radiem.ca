@@ -1,0 +1,60 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  0b334be0-adaf-4c69-a2ca-e6cabaa63bf4:
+    cardThumbAlignment: end
+    cardView:
+      - 'layoutElement:1f3c556f-34d8-4526-bea9-d5106c20e564'
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: b2068c76-9552-4640-b22e-630d50d2a46b
+            handle: null
+            instructions: null
+            label: News
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1f3c556f-34d8-4526-bea9-d5106c20e564
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 6ff1e3d6-7c4f-45fb-95b2-813f22dc717b
+            handle: null
+            instructions: null
+            label: Files
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e5151ccf-cb95-4097-ab3e-bbb2b0d853ba
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: c19afd01-f9a7-4ce8-aa6e-0e5df08b2714
+        userCondition: null
+    thumbFieldKey: 'layoutElement:e5151ccf-cb95-4097-ab3e-bbb2b0d853ba'
+handle: set
+hasTitleField: false
+icon: null
+name: set
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

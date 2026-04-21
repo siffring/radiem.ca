@@ -1,0 +1,6 @@
+fs: userPhotos
+handle: userPhotos
+hasUrls: false
+name: 'User Photos'
+sortOrder: 3
+url: null
