@@ -1,0 +1,362 @@
+@charset 'utf-8';
+
+@import 'settings';
+@import '../bower_components/motion-ui/src/motion-ui';
+@import '../bower_components/foundation-sites/scss/foundation';
+
+@include foundation-global-styles;
+@include foundation-grid;
+@include foundation-typography;
+@include foundation-button;
+@include foundation-forms;
+@include foundation-visibility-classes;
+@include foundation-float-classes;
+@include foundation-accordion;
+@include foundation-badge;
+@include foundation-breadcrumbs;
+@include foundation-button-group;
+@include foundation-callout;
+@include foundation-close-button;
+@include foundation-drilldown-menu;
+@include foundation-dropdown;
+@include foundation-dropdown-menu;
+@include foundation-flex-video;
+@include foundation-label;
+@include foundation-media-object;
+@include foundation-menu;
+@include foundation-off-canvas;
+@include foundation-orbit;
+@include foundation-pagination;
+@include foundation-progress-bar;
+@include foundation-slider;
+@include foundation-sticky;
+@include foundation-reveal;
+@include foundation-switch;
+@include foundation-table;
+@include foundation-tabs;
+@include foundation-thumbnail;
+@include foundation-title-bar;
+@include foundation-tooltip;
+@include foundation-top-bar;
+
+@import './components/base';
+@import './components/layout';
+@import './components/typography';
+
+html, body {
+	position: relative;
+	height: 100%;
+	background: #ddd;
+}
+
+.sidebar {
+	position: relative;
+	width: 100%;
+	text-align: center;
+	background: #56A2D4;
+	float: none;
+	@include breakpoint(large up) {
+		position: relative;
+		width: 36%;
+		max-width: 480px;
+		height: auto;
+		float: left;
+		 @media screen and ( min-height: 860px ){
+			position: fixed;
+			height: 100%;
+		 }
+	}
+
+}
+
+header {
+	padding: 40px;
+	background: #FFE200;
+	@include breakpoint(large up) {
+		padding: 50px 90px 40px 90px;
+	}
+
+	h1 {display: none;}
+
+	img {
+		max-width: 200px;
+		@include breakpoint(large up) {width: 100%;max-width: 100%;}
+	}
+}
+.logo-tagline {
+	text-align: left;
+	display: block;
+	padding-top: 20px;
+	font-family: "VisbyCF-Bold";
+	line-height: 1.2;
+  	padding-top: 5px;
+	text-align:center;
+	@include breakpoint(large up) {
+		text-align:left;
+	}
+}
+
+.cta {
+	padding: 40px;
+	text-align: center;
+	width: 100%;
+	margin-bottom: 50px;
+	@include breakpoint(large up) {
+		padding: 46px 80px 180px 80px;
+	}
+
+	a {
+		display: block;
+		width: 80%;
+		margin: 1.6em auto 0 auto;
+		padding: 12px 15px;
+		text-transform: uppercase;
+		font-size: 22px;
+		background: #267CB0;
+		border: 1px solid #6CB6E4;
+		transition: background-color 0.3s ease-in-out;
+	  	font-family: "Helsinki Light";
+		font-weight: normal;
+
+	}
+	a:hover {
+		background: #FFE200;
+		color: #333;
+		border-color: #FFE200;
+	}
+
+	h2 {
+		color: #fff;
+		width: 80%;
+		margin: auto;
+	    text-align: left;
+	    font-size: 34px;
+	    padding: 0 0 10px 0px;
+		line-height: 1.2;
+		text-align: center;
+		font-family: "Helsinki Light";
+		font-weight: normal;
+		@include breakpoint(large up) {
+				  width: 100%;
+		}
+	}
+}
+
+
+.main #mc_embed_signup .button {
+
+
+  height: 40px;
+  clear: both;
+  display: inline-block;
+  border-radius: 0;
+   padding: 12px 15px;
+  line-height: 0.5;
+  text-transform: uppercase;
+  font-size: 22px;
+
+
+  background: #267CB0;
+  border: 1px solid #6CB6E4;
+  transition: background-color 0.3s ease-in-out;
+  font-family: "Helsinki Light";
+  font-weight: normal;
+
+}
+.main #mc_embed_signup .button:hover {
+	background: #FFE200;
+	color: #333;
+	border-color: #FFE200;
+}
+#mc_embed_signup .indicates-required {
+	font-size: inherit !important;
+}
+
+.main #mc_embed_signup div#mce-responses {
+  float: left;
+  top: -1.4em;
+  padding: 0;
+  overflow: hidden;
+  width: 100%;
+  margin: 0;
+  clear: both;
+
+}
+
+#mc_embed_signup #mce-error-response {
+  display: none;
+}
+
+#mc_embed_signup #mce-success-response {
+	background-color: rgba(225, 253, 222, 0.59);
+  	padding: 20px;
+	color: #679C33;
+}
+
+
+.main {
+	position: relative;
+	padding: 40px 30px;
+	background: #fefefe;
+
+
+	@include breakpoint(medium up) { padding: 60px 80px;min-height: 500px;}
+	@include breakpoint(1330px up) { padding: 60px 80px;}
+
+
+	@include breakpoint(large up) {
+		margin-left: 36%;
+		max-width: 900px;
+	}
+
+	h1 {
+		font-family: "VisbyCF-Heavy";
+		text-transform: uppercase;
+		color:#98d1f2;
+		line-height: 1.1;
+		margin-bottom: 0.5em;
+	}
+
+	.featured h3 {
+		width: 80%;
+		margin: 1.2em auto;
+		line-height: 1.2;
+		text-align: center;
+		font-family: "Helsinki Medium";
+		font-weight: normal;
+		a {
+			color: #51A1D6;
+		}
+		a:hover {
+			color: #1E7BB2;
+		}
+	}
+
+	ul li {
+		list-style-type: square;
+	}
+
+	strong {
+		font-family: "VisbyCF-Bold";
+	}
+
+	@include breakpoint(1330px up) {
+		 margin-left: 480px;
+	}
+}
+
+
+nav.primary {
+
+	display: none;
+	background: #4FA2D4;
+
+	@include breakpoint(large up) {
+		display: block;
+		position: relative;
+		margin-left: 36%;
+		max-width: 900px;
+	}
+
+	@include breakpoint(1330px up) {
+		 margin-left: 480px;
+
+	}
+	//background: #ddd;
+	a {
+		font-size: 14px;
+		background: #4FA2D4;
+		padding: 20px 30px;
+		font-family: "VisbyCF-Bold";
+		text-align:center;
+		display: block;
+		text-transform: uppercase;
+		color: #fff;
+		color: rgba(255,255,255,0.7);
+		border-right: 1px solid  rgba(255,255,255,0.5);
+		transition: background-color 0.2s ease-in-out;
+
+		@include breakpoint(1250px up) {
+			padding: 20px 40px;
+			font-size: 16px;
+		}
+
+	}
+	a:hover, a.current {
+
+		background: #267CB0;
+	}
+}
+
+.mobile-subfooter {
+
+	background: #51A1D6;
+	@include hide-for(large);
+	padding-bottom: 40px;
+	position: relative;
+}
+
+.footer {
+	position:absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	padding: 20px 20px;
+	text-align: center;
+	color: rgba(255,255,255,0.7);
+	border-top: 1px solid rgba(255,255,255,0.4);
+}
+
+
+.featured {
+	padding: 20px;
+    background: #E7F5FC;
+    border-radius: 5px;
+    margin: 40px 0;
+}
+
+
+.faqList  dt {
+margin-top: 30px;
+  font-size: 18px;
+}
+
+ul.mobileNav {
+
+	background: #4AA1D6;
+	> li > a {
+		padding: 20px 30px;
+	}
+	li a {
+
+		color: #fff;
+
+		font-weight: 700;
+		text-shadow: 1px 1px 1px #1E7BB2;
+	}
+	ul  {
+			padding-bottom: 20px;
+			padding-left: 10px;
+	}
+
+	li a:hover {
+		color: #fff;
+	}
+}
+
+.petitionFormLinks a {
+	font-size: 22px;
+	display: inline-block;
+	padding: 14px 30px;
+	background: #FFE400;
+	color: #222;
+	font-family: "Helsinki Medium";
+	font-weight: normal;
+	transition: background-color 0.2s ease-in-out;
+	margin-right: 10px;
+
+	img {max-width: 1.2em; margin-right: 0.5em;}
+}
+.petitionFormLinks a:hover {
+	background: #95D0F3;
+}
